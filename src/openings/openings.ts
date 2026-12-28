@@ -154,7 +154,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: 'https://youtu.be/M9CwH47r6og?t=149',
 		},
-		pov: 'b',
+		pov: 'w',
 	},
 	{
 		id: 65,
@@ -165,7 +165,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: 'Unbreakable',
 			HLTierListBeginnerUrl: 'https://youtu.be/M9CwH47r6og?t=149',
 		},
-		pov: 'b',
+		pov: 'w',
 	},
 	{
 		id: 11,
