@@ -32,9 +32,9 @@
 	],
 	"devDependencies": {
 		"chessboard-element": "^1.2.0",
-		"lit": "^3.3.1",
-		"typescript": "^5.9.2",
-		"wireit": "^0.14.12"
+		"lit": "^3.3.3",
+		"typescript": "^7.1.2",
+		"wireit": "^0.15.0"
 	},
 	"peerDependencies": {
 		"chessboard-element": "^1.2.0",
