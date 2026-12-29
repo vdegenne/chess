@@ -220,7 +220,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: 'Legit',
 			HLTierListBeginnerUrl: 'https://youtu.be/M9CwH47r6og?t=1491',
 		},
-		pov: 'b',
+		pov: 'w',
 	},
 	{
 		id: 60,
