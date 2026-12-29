@@ -509,7 +509,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: 'Garbage',
 			HLTierListBeginnerUrl: 'https://youtu.be/z3FBRlzSMHc?t=223',
 		},
-		pov: 'w',
+		pov: 'b',
 	},
 	{
 		id: 85,
