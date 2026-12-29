@@ -546,6 +546,16 @@ const openings: Chess.OpeningInterface[] = [
 		id: 32,
 		name: 'Damiano Defense',
 		line: 'e4 e5 Nf3 f6',
+		tierLists: {
+			HLTierListBeginner: undefined,
+			HLTierListBeginnerUrl: undefined,
+		},
+		pov: 'b',
+	},
+	{
+		id: 113,
+		name: 'Damiano Gambit',
+		line: 'e4 e5 Nf3 f6 Nxe5 fxe5 Qh5+',
 		trick: true,
 		tierLists: {
 			HLTierListBeginner: undefined,
@@ -553,7 +563,6 @@ const openings: Chess.OpeningInterface[] = [
 		},
 		pov: 'b',
 	},
-
 	{
 		id: 33,
 		name: "Queen's Pawn Opening: Blackmar, Blackmar-Diemer Gambit",
@@ -833,6 +842,7 @@ const openings: Chess.OpeningInterface[] = [
 		id: 67,
 		name: "Fool's Mate",
 		line: 'f3 e6 g4 Qh4#',
+		trick: true,
 		tierLists: {
 			HLTierListBeginner: 'Tricks only',
 			HLTierListBeginnerUrl: 'https://youtu.be/fHsb7-LbC34?t=222',
@@ -1119,6 +1129,7 @@ const openings: Chess.OpeningInterface[] = [
 		id: 106,
 		name: 'Réti Opening: Tennison Gambit #',
 		line: 'e4 d5 Nf3 dxe4 Ne5 f6 Qh5+ g6 Bc4 gxh5 Bf7#',
+		trick: true,
 		tierLists: {
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: undefined,
@@ -1130,6 +1141,7 @@ const openings: Chess.OpeningInterface[] = [
 		id: 107,
 		name: 'Englund Gambit #',
 		line: 'd4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3 Bb4 Qd2 Bxc3 Qxc3 Qc1#',
+		trick: true,
 		tierLists: {
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: undefined,
@@ -1151,6 +1163,7 @@ const openings: Chess.OpeningInterface[] = [
 		id: 109,
 		name: "King's Pawn Opening: Latvian Gambit #",
 		line: 'e4 e5 Nf3 f5 Nxe5 Bc5 exf5 Bxf2+ Kxf2 Qh4+ Kg1 Qd4#',
+		trick: true,
 		tierLists: {
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: undefined,
