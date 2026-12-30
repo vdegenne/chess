@@ -550,7 +550,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: undefined,
 		},
-		pov: 'b',
+		pov: 'w',
 	},
 	{
 		id: 113,
@@ -561,7 +561,7 @@ const openings: Chess.OpeningInterface[] = [
 			HLTierListBeginner: undefined,
 			HLTierListBeginnerUrl: undefined,
 		},
-		pov: 'b',
+		pov: 'w',
 	},
 	{
 		id: 33,
